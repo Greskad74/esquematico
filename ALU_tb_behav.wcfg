@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="ALU_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="ALU_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="10,069,995 ps"></ZoomStartTime>
+      <ZoomEndTime time="10,070,002 ps"></ZoomEndTime>
+      <Cursor1Time time="10,070,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="276"></NameColumnWidth>
+      <ValueColumnWidth column_width="120"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="30" />
+   <wvobject fp_name="/ALU_tb/select" type="array">
+      <obj_property name="ElementShortName">select[2:0]</obj_property>
+      <obj_property name="ObjectShortName">select[2:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/A" type="array">
+      <obj_property name="ElementShortName">A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">A[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/B" type="array">
+      <obj_property name="ElementShortName">B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">B[3:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dataOut" type="array">
+      <obj_property name="ElementShortName">dataOut[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dataOut[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/Cout" type="logic">
+      <obj_property name="ElementShortName">Cout</obj_property>
+      <obj_property name="ObjectShortName">Cout</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/Borrow" type="logic">
+      <obj_property name="ElementShortName">Borrow</obj_property>
+      <obj_property name="ObjectShortName">Borrow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/BorrowBA" type="logic">
+      <obj_property name="ElementShortName">BorrowBA</obj_property>
+      <obj_property name="ObjectShortName">BorrowBA</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/Width" type="array">
+      <obj_property name="ElementShortName">Width[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Width[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/select" type="array">
+      <obj_property name="ElementShortName">select[2:0]</obj_property>
+      <obj_property name="ObjectShortName">select[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/A" type="array">
+      <obj_property name="ElementShortName">A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">A[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/B" type="array">
+      <obj_property name="ElementShortName">B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">B[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/dataOut" type="array">
+      <obj_property name="ElementShortName">dataOut[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dataOut[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Cout" type="logic">
+      <obj_property name="ElementShortName">Cout</obj_property>
+      <obj_property name="ObjectShortName">Cout</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Borrow" type="logic">
+      <obj_property name="ElementShortName">Borrow</obj_property>
+      <obj_property name="ObjectShortName">Borrow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/BorrowBA" type="logic">
+      <obj_property name="ElementShortName">BorrowBA</obj_property>
+      <obj_property name="ObjectShortName">BorrowBA</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/suma" type="array">
+      <obj_property name="ElementShortName">suma[3:0]</obj_property>
+      <obj_property name="ObjectShortName">suma[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/restaAB" type="array">
+      <obj_property name="ElementShortName">restaAB[3:0]</obj_property>
+      <obj_property name="ObjectShortName">restaAB[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/restaBA" type="array">
+      <obj_property name="ElementShortName">restaBA[3:0]</obj_property>
+      <obj_property name="ObjectShortName">restaBA[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Width" type="array">
+      <obj_property name="ElementShortName">Width[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Width[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/select" type="array">
+      <obj_property name="ElementShortName">select[2:0]</obj_property>
+      <obj_property name="ObjectShortName">select[2:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/A" type="array">
+      <obj_property name="ElementShortName">A[3:0]</obj_property>
+      <obj_property name="ObjectShortName">A[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/B" type="array">
+      <obj_property name="ElementShortName">B[3:0]</obj_property>
+      <obj_property name="ObjectShortName">B[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/dataOut" type="array">
+      <obj_property name="ElementShortName">dataOut[3:0]</obj_property>
+      <obj_property name="ObjectShortName">dataOut[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Cout" type="logic">
+      <obj_property name="ElementShortName">Cout</obj_property>
+      <obj_property name="ObjectShortName">Cout</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Borrow" type="logic">
+      <obj_property name="ElementShortName">Borrow</obj_property>
+      <obj_property name="ObjectShortName">Borrow</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/BorrowBA" type="logic">
+      <obj_property name="ElementShortName">BorrowBA</obj_property>
+      <obj_property name="ObjectShortName">BorrowBA</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/suma" type="array">
+      <obj_property name="ElementShortName">suma[3:0]</obj_property>
+      <obj_property name="ObjectShortName">suma[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/restaAB" type="array">
+      <obj_property name="ElementShortName">restaAB[3:0]</obj_property>
+      <obj_property name="ObjectShortName">restaAB[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/restaBA" type="array">
+      <obj_property name="ElementShortName">restaBA[3:0]</obj_property>
+      <obj_property name="ObjectShortName">restaBA[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/uut/Width" type="array">
+      <obj_property name="ElementShortName">Width[31:0]</obj_property>
+      <obj_property name="ObjectShortName">Width[31:0]</obj_property>
+   </wvobject>
+</wave_config>

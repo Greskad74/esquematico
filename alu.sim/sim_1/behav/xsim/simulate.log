@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+=== Test 1: Pass A ===
+A=1100, B=0011, dataOut=1100
+=== Test 2: Suma A + B ===
+A=1001, B=0111, dataOut=0000, Cout=1
+=== Test 3: Resta A - B ===
+A=1001, B=0111, dataOut=0010, Borrow=0
+=== Test 4: AND A & B ===
+A=1100, B=1010, dataOut=1000
+=== Test 5: Suma con acarreo ===
+A=1111, B=0001, dataOut=0000, Cout=1
+=== Simulación completada ===
+$finish called at time : 70 ns : File "C:/Users/zayam/barbosa/alu/alu.srcs/sim_1/new/ALU_tb.sv" Line 78
